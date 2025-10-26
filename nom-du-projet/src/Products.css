@@ -1,0 +1,139 @@
+body {
+    background-color: #efecec;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .products-container {
+    padding: 2rem;
+    background-color: #e6e6e6;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  }
+  
+  .parquet-buttons .btn {
+    transition: all 0.3s ease;
+    border-radius: 20px;
+    padding: 0.5rem 1.5rem;
+  }
+  
+  .parquet-buttons .btn:hover {
+    background-color: #1e88e5;
+    color: white;
+  }
+  
+  .product-image {
+    transition: transform 0.3s ease;
+    border-radius: 12px;
+  }
+  
+  .product-image:hover {
+    transform: scale(1.02);
+  }
+  
+  .card {
+    transition: all 0.3s ease;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .card h5 {
+    font-weight: 600;
+  }
+  
+  .card-body button {
+    border-radius: 25px;
+  }
+  .video-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  .video-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+  }
+  
+  .image-overlay {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+  }
+  
+  .image-overlay img {
+    max-width: 90%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+  .product-card {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding: 20px;
+  }
+  
+  .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  }
+  
+  .product-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  .product-price {
+    font-size: 1rem;
+    color: #777;
+    margin-bottom: 15px;
+  }
+  
+  .btn-custom-primary {
+    background-color: #ff4d4f;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+  }
+  
+  .btn-custom-primary:hover {
+    background-color: #ebb9b9;
+  }
+  
+  .btn-custom-fav {
+    background-color: transparent;
+    color: #e63946;
+    border: 2px solid #e63946;
+    padding: 8px 14px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-custom-fav:hover {
+    background-color: #e63946;
+    color: white;
+  }
+  

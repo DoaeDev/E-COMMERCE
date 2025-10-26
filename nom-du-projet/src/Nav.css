@@ -1,0 +1,58 @@
+/* Nav.css أو داخل ملف CSS الخاص بـ Navbar */
+.navbar {
+    position: fixed;  /* جعل الـ navbar ثابت */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;  /* تأكد أن navbar في الأعلى */
+  }
+  
+  /* Home.css أو داخل ملف CSS الخاص بـ Home */
+  .home-section {
+    background-color: #fcdde9;
+    min-height: 100vh;
+    padding-top: 100px;  /* المسافة بين navbar والمحتوى */
+  }
+  
+  .home-img {
+    width: 100%; /* تكبير الصورة */
+    max-width: 500px; /* لتحديد الحجم الأقصى للصورة */
+  }
+  .icon-container {
+    position: relative;
+  }
+  
+  .icon-container .badge {
+    font-size: 0.7rem;
+    padding: 4px 6px;
+  }
+  .cart-dropdown {
+    width: 280px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    
+    .cursor-pointer {
+    cursor: pointer;
+    }
+/* تخصيص أيقونة القلب */
+.icon-container .fs-5 {
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.icon-container .cursor-pointer:hover {
+  color: #e74c3c; /* اللون الأحمر عند التمرير */
+}
+
+/* شارة المفضلات */
+.icon-container .badge {
+  font-size: 0.9rem;
+  background-color: #e74c3c;
+  color: #fff;
+  width: 20px;
+  height: 20px;
+  text-align: center;
+  line-height: 18px;
+  border-radius: 50%;
+}

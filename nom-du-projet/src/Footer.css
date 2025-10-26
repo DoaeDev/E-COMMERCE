@@ -1,0 +1,87 @@
+.footer {
+    background-color: rgb(252, 251, 251);
+    padding: 20px 0;
+    font-family: Arial, sans-serif;
+  }
+  
+  .footer-top {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .social-media {
+    display: inline-block;
+    text-align: left;
+  }
+  
+  .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .social-icon {
+    text-decoration: none;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    border-radius: 50%;
+    transition: background-color 0.3s;
+  }
+  
+  .social-icon:hover {
+    background-color: #555;
+  }
+  
+  .footer-main {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+  }
+  
+  .footer-column {
+    width: 23%;
+    padding: 10px;
+  }
+  
+  .footer-column.company,
+  .footer-column.contact {
+    width: 48%; /* Set both 'Company' and 'Contact' to take 48% of the width */
+  }
+  
+  .footer-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .footer-column a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .footer-column a:hover {
+    color: #007bff;
+  }
+  
+  .footer-bottom {
+    background-color: rgba(0, 0, 0, 0.05);
+    text-align: center;
+    padding: 10px;
+  }
+  
+  .footer-link {
+    text-decoration: none;
+    color: inherit;
+    font-weight: bold;
+  }
+  
+  .footer-link:hover {
+    color: #007bff;
+  }
+  
